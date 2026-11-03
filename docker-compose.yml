@@ -1,6 +1,6 @@
 services:
   metabase:
-    image: metabase/metabase:v0.65.2
+    image: metabase/metabase:v0.65.3
     container_name: metabase
     ports:
       - "${MB_JETTY_PORT:-3000}:3000"
